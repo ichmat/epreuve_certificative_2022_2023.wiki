@@ -1,1 +1,34 @@
-![mermaid-diagram-2023-03-10-154740](https://user-images.githubusercontent.com/64349697/224346407-37ecac2d-1cd8-4607-b831-9a3498906bee.svg)
+```mermaid
+erDiagram
+
+    User ||--|| STATS : contains
+     STATS ||--}o COURSES : contains 
+     %% }o zero or more / only one ||
+
+    User {
+      int  userId PK
+      string mail
+      string pseudo
+      string password
+      int poid 
+      int taille
+      int VMA
+    }
+
+    STATS {
+      int statsId PK 
+      int idCourse FK
+      int vitesseMoyenne
+    }
+
+    
+    COURSES {
+      int courseId PK 
+      int vitesse
+      int distance
+      int temps
+      dateFormat date
+    }
+
+```
+ 
