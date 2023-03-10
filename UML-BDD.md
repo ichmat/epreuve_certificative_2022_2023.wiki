@@ -45,11 +45,6 @@ erDiagram
       string name
       int count
     }
-        RESSOUCES {
-      int ressourcesId PK
-      string name
-      int count
-    }
         BUILDING {
       int buildingId PK
       string name
@@ -61,5 +56,7 @@ erDiagram
       int y
     }
 
+
+ 
 ```
  
