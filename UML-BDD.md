@@ -1,11 +1,12 @@
 ```mermaid
 erDiagram
-    User ||--|| TOWN : got
-    User ||--|| STATS : contains
+    User ||--|| TOWN : Have
+    User ||--|| STATS : Have
      STATS ||--}o COURSES : contains 
-     TOWN ||--}o RESSOUCES : contains 
+     TOWN ||--}o RESSOUCES : Have 
      TOWN ||--}o BUILDING : contains 
-     BUILDING ||--|| POSITION : contains
+     BUILDING ||--|| POSITION : Need
+     BUILDING ||--|| CRAFTRESSOURCES : Need
      %% }o zero or more / only one ||
 
     User {
@@ -49,14 +50,17 @@ erDiagram
       int buildingId PK
       string name
     }
+        CRAFTRESSOURCES {
+      int craftRessourcesId PK
+      int buildingId FK
+      int ressourcesId FK
+      int count
+    }
         POSITION {
       int buildingId FK
       int x
       int z
       int y
     }
-
-
- 
 ```
  
