@@ -5,7 +5,8 @@ erDiagram
      STATS ||--}o COURSES : contains 
      TOWN ||--}o RESSOUCES : Have 
      TOWN ||--}o BUILDING : contains 
-     BUILDING ||--|| POSITION : Need
+     TOWN ||--}o ATTACK : contains 
+     BUILDING ||--|| POSITION : N
      BUILDING ||--|| CRAFTRESSOURCES : Need
      %% }o zero or more / only one ||
 
@@ -37,9 +38,13 @@ erDiagram
         TOWN {
       int townId
       int userId FK
-      int townId PK 
       int ressourcesId FK
       int buildingId FK
+    }
+        ATTACK {
+      int attackId
+      int townId FK
+      int level 
     }
         RESSOUCES {
       int ressourcesId PK
