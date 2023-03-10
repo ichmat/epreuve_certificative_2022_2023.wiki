@@ -3,11 +3,12 @@ erDiagram
     User ||--|| TOWN : Have
     User ||--|| STATS : Have
      STATS ||--}o COURSES : Use 
-     TOWN ||--}o RESSOUCES : Contains 
+     TOWN ||--}o RESSOURCES : Contains 
      TOWN ||--}o BUILDING : contains 
      TOWN ||--}o ATTACK : contains 
      BUILDING ||--|| POSITION : Need
      BUILDING ||--|| CRAFTRESSOURCES : Need
+    CRAFTRESSOURCES ||--|o RESSOURCES : Contains
      %% }o zero or more / only one ||
 
     User {
@@ -22,8 +23,10 @@ erDiagram
 
     STATS {
       int statsId PK 
-      int idCourse FK
+      int userId FK
       int vitesseMoyenne
+      int totalCalorieDepense
+      dateFormat lastCourse
     }
 
     
@@ -38,26 +41,26 @@ erDiagram
         TOWN {
       int townId
       int userId FK
+      int attackId FK
       int ressourcesId FK
       int buildingId FK
     }
         ATTACK {
-      int attackId
-      int townId FK
+      int attackId PK
       int level 
     }
-        RESSOUCES {
+        RESSOURCES {
       int ressourcesId PK
       string name
       int count
     }
         BUILDING {
       int buildingId PK
+      int craftRessourcesId FK
       string name
     }
         CRAFTRESSOURCES {
       int craftRessourcesId PK
-      int buildingId FK
       int ressourcesId FK
       int count
     }
