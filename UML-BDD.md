@@ -2,11 +2,11 @@
 erDiagram
     User ||--|| TOWN : Have
     User ||--|| STATS : Have
-     STATS ||--}o COURSES : contains 
-     TOWN ||--}o RESSOUCES : Have 
+     STATS ||--}o COURSES : Use 
+     TOWN ||--}o RESSOUCES : Contains 
      TOWN ||--}o BUILDING : contains 
      TOWN ||--}o ATTACK : contains 
-     BUILDING ||--|| POSITION : N
+     BUILDING ||--|| POSITION : Need
      BUILDING ||--|| CRAFTRESSOURCES : Need
      %% }o zero or more / only one ||
 
