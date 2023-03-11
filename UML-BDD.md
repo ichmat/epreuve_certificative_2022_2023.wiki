@@ -56,8 +56,8 @@ erDiagram
     }
     
     ATTACK {
-        int attackId PK,FK
-        int townId PK,FK
+        int attackId PK, FK
+        int townId PK, FK
         dateFormat appearanceDate
         int power
     }
@@ -94,8 +94,8 @@ erDiagram
     }
     
     CRAFTRESSOURCES {
-        int buildingId PK,FK
-        int ressourcesId PK,FK
+        int buildingId PK, FK
+        int ressourcesId PK, FK
         int count
     }
 
@@ -106,20 +106,20 @@ erDiagram
     }
 
     UPGRADEITEM {
-        int buildingId PK,FK
-        int itemId PK,FK
+        int buildingId PK, FK
+        int itemId PK, FK
         int count
     }
 
     UPGRADERESSOURCES {
-        int buildingId PK,FK
-        int ressourcesId PK,FK
+        int buildingId PK, FK
+        int ressourcesId PK, FK
         int count
     }
 
     REPAIRRESSOURCES {
-        int buildingId PK,FK
-        int ressourcesId PK,FK
+        int buildingId PK, FK
+        int ressourcesId PK, FK
         int count
         double levelMutliplicator
         long timeSec
@@ -132,8 +132,8 @@ erDiagram
     }
 
     RESSOURCESCONTAIN{
-        int ressourcesId PK,FK
-        int townId PK,FK
+        int ressourcesId PK, FK
+        int townId PK, FK
         int count
     }
     
