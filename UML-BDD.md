@@ -56,8 +56,8 @@ erDiagram
     }
     
     ATTACK {
-        int attackId PK, FK ""
-        int townId PK, FK ""
+        int attackId PK, FK 
+        int townId PK, FK 
         dateFormat appearanceDate
         int power
     }
