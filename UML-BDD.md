@@ -2,7 +2,7 @@
 erDiagram
     User ||--|| TOWN : Have
     User ||--|| STATS : Have
-    STATS ||--o{ COURSES : Contains 
+    User ||--o{ COURSES : Contains 
     TOWN ||--o{ RESSOURCESCONTAIN : Contains 
     TOWN ||--o{ BUILDING : Contains 
     TOWN ||--o{ ATTACK : Contains 
@@ -43,6 +43,7 @@ erDiagram
     
     COURSES {
         int courseId PK 
+        int userId FK 
         int speed
         int distance
         long timeSec
@@ -51,8 +52,8 @@ erDiagram
     }
 
     TOWN {
-        int townId
-        int userId FK
+        int townId PK
+        int userId PK, FK
     }
     
     ATTACK {
