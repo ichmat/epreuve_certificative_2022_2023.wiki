@@ -2,11 +2,11 @@
 
 ## UML
 
-![image](https://user-images.githubusercontent.com/54627723/224482706-c6ebca9c-93f6-4676-a6ae-a6ef53654163.png)
+![image](https://user-images.githubusercontent.com/54627723/224531099-0b921440-d78c-4dfe-a342-44f0eb738b02.png)
 
 ## MLD
 
-![image](https://user-images.githubusercontent.com/54627723/224482692-33fd74b8-c3c7-45b1-98d0-1d9d43413280.png)
+![image](https://user-images.githubusercontent.com/54627723/224531101-eef5e117-0733-4c3b-a8ae-3349498a95c1.png)
 
 ## Mermaid UML
 
