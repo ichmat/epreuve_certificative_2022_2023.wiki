@@ -8,7 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/54627723/224531101-eef5e117-0733-4c3b-a8ae-3349498a95c1.png)
 
-## Mermaid UML
+## Mermaid UML (pas à jour)
 
 ```mermaid
 erDiagram
