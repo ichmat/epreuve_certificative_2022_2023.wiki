@@ -2,11 +2,11 @@
 
 ## UML
 
-![image](https://user-images.githubusercontent.com/54627723/224531099-0b921440-d78c-4dfe-a342-44f0eb738b02.png)
+![image](https://github.com/ichmat/epreuve_certificative_2022_2023/assets/54627723/5a381e23-0d53-4f11-ad5d-2d2a9fffd7e9)
 
 ## MLD
 
-![image](https://user-images.githubusercontent.com/54627723/224531101-eef5e117-0733-4c3b-a8ae-3349498a95c1.png)
+![image](https://github.com/ichmat/epreuve_certificative_2022_2023/assets/54627723/fe412199-2260-4ef8-bf06-5dd931e062b3)
 
 ## Mermaid UML (pas à jour)
 
