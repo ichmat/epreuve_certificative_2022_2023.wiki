@@ -1,5 +1,5 @@
 
-Lien cahier des charges : https://auvencecom-my.sharepoint.com/:w:/g/personal/matteo_lopes_ynov_com/ESy9J1es-d1KuP2fmzCZRqIB8R3XH506W4qghRKprk2qPQ?e=OJMDUU
+Lien cahier des charges : https://auvencecom-my.sharepoint.com/:w:/g/personal/matteo_lopes_ynov_com/ESy9J1es-d1KuP2fmzCZRqIB3mV0E1sq-TovWRRDMeb2yw?e=33YHak
 
 Lien cahier des charges techniques : https://auvencecom-my.sharepoint.com/:w:/g/personal/matteo_lopes_ynov_com/Ed7YRsvYCYNCov19K1MTbjABqIk3lAJ7h8SNbRXdecJ0_Q?e=sN08Ao
 
